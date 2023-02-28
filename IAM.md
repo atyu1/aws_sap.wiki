@@ -67,3 +67,9 @@
 1. Find samples with AWS Managed policies or custom templates
 2. Customize the policies or generate own by Policy Generator with IAM Access Analyzer
 3. Custom policies can be validated with IAM Access Analyzer
+
+## Policy Generator with IAM Access Analyzer
+1. Run you application or task
+2. Request policy from IAM access Analyzer
+3. Check if working
+4. Modify further 
