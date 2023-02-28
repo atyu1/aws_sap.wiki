@@ -1,5 +1,3 @@
-# IAM for AWS CAP
-
 - Principle of least privilege
 - IAM Policy Language - Remeber: PARC
 
