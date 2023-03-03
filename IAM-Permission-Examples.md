@@ -3,7 +3,7 @@
 ## Allow to see: EC2, LoadBalancing, CloudWatch Metrics
 ```
 {
-  "Version": "2022-10-10",
+  "Version": "2012-10-10",
   "Statement": [
     {
       "Effect": "Allow",
