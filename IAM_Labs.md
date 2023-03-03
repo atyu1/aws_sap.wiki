@@ -1,2 +1,2 @@
-- [X] Use the policies in IAM_Permissions_Examples and test on couple of users groups
-- [ ]
+- [X] Use the policies in IAM_Permissions_Examples and test on couple of users or groups with policies there
+- [X] Always test allowed and unallowed things to see that it works
