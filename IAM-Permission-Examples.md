@@ -25,4 +25,25 @@
   ]
 }
 ```
+## S3 Allow to Upload and Download Objects from bucket "magnesium"
 
+```
+{
+  "Version":"2012-10-17",
+  "Id": "S3-Magnesium-Upl-Down",
+  "Statement": [
+    {
+      "Sid": "1",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": ["arn:aws:iam::123456789012:newjohnyuser"]
+      },
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject"
+      ],
+      "Resource": ["arn:aws:s3:::magnesium/*"]
+    }
+  ]
+}
+```
