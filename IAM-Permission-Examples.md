@@ -36,13 +36,13 @@
       "Sid": "1",
       "Effect": "Allow",
       "Principal": {
-        "AWS": ["arn:aws:iam::123456789012:newjohnyuser"]
+        "AWS": ["arn:aws:iam::000000000000:user/newjohnyuser"]
       },
       "Action": [
         "s3:GetObject",
         "s3:PutObject"
       ],
-      "Resource": ["arn:aws:s3:::magnesium/*"]
+      "Resource": ["arn:aws:s3:::newjohnyuser-magnesium/*"]
     }
   ]
 }
