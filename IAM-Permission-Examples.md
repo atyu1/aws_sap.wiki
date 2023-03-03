@@ -25,7 +25,7 @@
   ]
 }
 ```
-## S3 Allow to Upload and Download Objects from bucket "magnesium"
+## S3 Allow to Upload and Download Objects from bucket "newjohnyuser-magnesium"
 
 ```
 {
