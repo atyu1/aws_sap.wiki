@@ -11,7 +11,7 @@
       "Resource": "*"
     }, {
       "Effect": "Allow",
-      "Action": "elasticloadbalancing:Describe*"
+      "Action": "elasticloadbalancing:Describe*",
       "Resource": "*"
     }, {
       "Effect": "Allow",
