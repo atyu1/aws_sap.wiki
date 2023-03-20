@@ -42,6 +42,9 @@
 ### AWS Organizations Service Control Policies (SCP)
 - Limit inside organization whats allowed
 - Restrict powerful actions except for Admins
+- Consolidated billing for services
+- Can share reserved instances!
+- Main account = Management Account, the rest are member accounts
 
 ### IAM Permision Boundaries
 - Limitation for maximum permission
