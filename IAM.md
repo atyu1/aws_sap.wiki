@@ -45,7 +45,7 @@
 - Consolidated billing for services
 - Can share reserved instances!
 - Main account = Management Account, the rest are member accounts
-- Managment is the OU creator
+- Management is the OU creator and NO SCP is applied
 
 ### IAM Permision Boundaries
 - Limitation for maximum permission
