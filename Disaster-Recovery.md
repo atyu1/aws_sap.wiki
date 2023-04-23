@@ -44,6 +44,15 @@
 - Expensive
 - This can be also a case with Multi Site on Cloud only (DB migration via DBMS constantly)
 
+# AWS Backup
+- Fully AWS Managed
+- Manage all backup for various services from central place (good to have overview)
+- Supports plenty of services EC2, DRS, EBS, S3, EFS, DocumentDB, ...
+- Cross Region backups is possible to configure
+- Point in Time Recovery supported
+- On-Demand and Scheduled Backups
+- Backup Plans define frequency and retention period and other features
+
 # AWS Fault Injection Service (FIS)
 - Used to leverage Chaos Monkey
 - Test failures, high CPUs and other issues
