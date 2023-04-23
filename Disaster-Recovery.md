@@ -12,7 +12,7 @@
 - Faster Recovery = Higher Cost
 
 # Strategies
-- Following strategies goes from Lowest RTO to Highest
+- Following strategies goes from Highest RTO to Lowest
 
 ## 1. Backup & Restore
 - High RPO and RTO
