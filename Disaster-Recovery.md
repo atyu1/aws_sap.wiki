@@ -44,6 +44,13 @@
 - Expensive
 - This can be also a case with Multi Site on Cloud only (DB migration via DBMS constantly)
 
+# AWS Fault Injection Service (FIS)
+- Used to leverage Chaos Monkey
+- Test failures, high CPUs and other issues
+- Supporting specific Services, ECS, EKS, EC2, ...
+- Use templates which defines disruptions
+- After generates reports to see the results
+
 # Notes:
 - Automated backups and snapshots are good use cases
 - Use snowball and snowcone for on pre migration 
