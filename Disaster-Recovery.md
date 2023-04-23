@@ -51,7 +51,7 @@
 - Use templates which defines disruptions
 - After generates reports to see the results
 
-# Notes:
+# Notes
 - Automated backups and snapshots are good use cases
 - Use snowball and snowcone for on pre migration 
 - Leverage and know which services are HA by default (ELB, Route53, S3, ...)
