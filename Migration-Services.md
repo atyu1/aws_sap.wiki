@@ -25,3 +25,10 @@
 - Very similar to MGN
 - Same applies, failover is needed to production within minutes
 - It can failover back to on prem if all good
+
+## AWS Migration Evaluator
+- Building Data Driver Business Case for Migration
+- Can use Agents to collect data and create report
+- Collect snapshots, usage, utilization,...
+- Helps to analyze current state and compare with target state to create migration plan
+- Data can be source from Agent or Import based on Templates and manual filling the info
