@@ -22,3 +22,5 @@
   - Snowcone - 8TB HDD or 14TB SSD - Datasync indcluded - no bateries included
   - Snowball - 80TB (Storage optimized) - 42TB (Compute optimized)
   - Snowmobile - < 100PB - huge data movement up to Exabyte
+
+- AWS Fault Injection Simulator (FIS) - chaos engineering, used to randomly introduce problem (High CPU, EC2 down, ...) to verify resiliency
