@@ -17,7 +17,7 @@
   - Volume Gateway - iSCSI interface backed by S3, Cached - most frequently used stored `or` Stored - entire data set onPrem and scheduled uploads
   - Tape Gateway - iSCSI backed by Tape S3 Storage
 
-- SnowFamily
+- SnowFamily - OpsHub - GUI to run on PC for Swnow Family management
   - Snowcone - 8TB HDD or 14TB SSD - Datasync indcluded - no bateries included
   - Snowball - 80TB (Storage optimized) - 42TB (Compute optimized)
   - Snowmobile - < 100PB - huge data movement up to Exabyte
