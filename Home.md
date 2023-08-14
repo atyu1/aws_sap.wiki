@@ -10,3 +10,14 @@
   - Repurchase - drop some items and buy other, example move to Saas
   - Retire - retire old unused things, more secure and cost savings
   - Retain - decide to not go to the cloud
+
+- Storage Gateways
+  - S3 File Gateway - S3 backed normal NFS server - not using Glacier as option
+  - FSx File Gateway - Native SMB support for onPrem Windows servers + support frequently used cache, backed by FsX Samba
+  - Volume Gateway - iSCSI interface backed by S3, Cached - most frequently used stored `or` Stored - entire data set onPrem and scheduled uploads
+  - Tape Gateway - iSCSI backed by Tape S3 Storage
+
+- SnowFamily
+  - Snowcone - 8TB HDD or 14TB SSD - Datasync indcluded - no bateries included
+  - Snowball - 80TB (Storage optimized) - 42TB (Compute optimized)
+  - Snowmobile - < 100PB - huge data movement up to Exabyte
