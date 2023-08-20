@@ -2,6 +2,12 @@
 
 - IAM Permission Bundaries can be applied to users and roles only - not to groups
 - IAM Policies follow EPARC - Effect, Principal, Action, Resource, Condition
+- IAM Access Analyzer - defined zone of trust is ok, check every access beyond and report, like S3 access via role but account have too, etc
+- IAM Access Analyzer Policy Validation - validates Access Policies against best practices- provides warnings
+- IAM Access Analyzer Policy Generator - Helps to create policies based on activity - least privilege
+- STS used just for cross account, third party or services access
+- 
+
 
 
 - Data Migration 6x R
