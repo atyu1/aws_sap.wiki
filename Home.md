@@ -6,7 +6,14 @@
 - IAM Access Analyzer Policy Validation - validates Access Policies against best practices- provides warnings
 - IAM Access Analyzer Policy Generator - Helps to create policies based on activity - least privilege
 - STS used just for cross account, third party or services access
-- 
+- Evaluation Logic:
+  - `DORIIAMS`
+  - `D`eny - explicit deny in any policy
+  - `O`rganizational SCP - if no explicit allow, deny
+  - `R`esource based policy if no explicit deny, allow
+  - `I`dentity based polic - if no explicit allow, deny
+  - `IAM` Policy - if no explicit allow, deny
+  - `S`ession policy - if no explicit allow, deny
 
 
 
