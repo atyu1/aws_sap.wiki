@@ -27,6 +27,9 @@
 
 - KMS - User Managed (Customer management and rotation), AWS Managed (viewable), AWS Internal (used but not visible)
 - KMS Created - regular - External Keys - imported to KMS
+- Import to KMS - only symetric keys and not with CloudHSM, no rotation
+- KMS Multi Region keys - primary in one main region, replicates keys to multiple region, same ID,name and so
+- CloudHSM - Keystore for KMS - 
 
 - Data Migration 6x R
   - Rehost - lift and shift
