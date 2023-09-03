@@ -15,6 +15,10 @@
   - `IAM` Policy - if no explicit allow, deny
   - `S`ession policy - if no explicit allow, deny
 
+- RAM most common usesaces:
+  - Share VPC Subnet - does not share Security Groups
+  - Share Prefix list - can be applied for SG in other account
+  - Share Outbound Route 53 Resolver
 
 
 - Data Migration 6x R
