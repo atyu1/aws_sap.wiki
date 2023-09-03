@@ -33,6 +33,14 @@
 
 - SSM Parameter Store - using KMS and IAM Policies, tree structure for Department, App and policies
 - SSM Parameter Store Policies - allow to Expire - TTL, with support of change notification to EventBridge
+- Secrets Manager - more costly but it support automatic rotation (possible to do via lambda)
+
+- RDS Security
+  - Supports TDE for Oracle
+  - IAM Authentication for Postgres, MariaDB, Mysql
+  - Authorization can be only within RDS
+  - Cloudtrail is not tracking
+  - Encrypt EBS below is only via snapshots
 
 - Data Migration 6x R
   - Rehost - lift and shift
