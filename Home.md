@@ -21,6 +21,8 @@
   - Share Outbound Route 53 Resolver
 
 - Cloudtrail - keeps logs for 90 daya - for longer move to cloudwatch
+- Cloudtrail Insight - watch unusual activities, login attempts, missing regular logins, limit hit, ... (based on baseline and analyze by ML)
+
 
 - Data Migration 6x R
   - Rehost - lift and shift
