@@ -31,6 +31,9 @@
 - KMS Multi Region keys - primary in one main region, replicates keys to multiple region, same ID,name and so
 - CloudHSM - Keystore for KMS - 
 
+- SSM Parameter Store - using KMS and IAM Policies, tree structure for Department, App and policies
+- SSM Parameter Store Policies - allow to Expire - TTL, with support of change notification to EventBridge
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
