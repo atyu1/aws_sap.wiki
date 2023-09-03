@@ -25,6 +25,8 @@
 - Cloudtrail can send any events logged (like AsumeRole API was made) and send to EventBridge -> SNS
 - Cloudtrail - EventBridge is the fastest reaction, CloudWatch can count and do alerts after for example 5 unsuccessful logins,...
 
+- KMS - User Managed (Customer management and rotation), AWS Managed (viewable), AWS Internal (used but not visible)
+- KMS Created - regular - External Keys - imported to KMS
 
 - Data Migration 6x R
   - Rehost - lift and shift
