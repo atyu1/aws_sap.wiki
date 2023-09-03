@@ -20,6 +20,7 @@
   - Share Prefix list - can be applied for SG in other account
   - Share Outbound Route 53 Resolver
 
+- Cloudtrail - keeps logs for 90 daya - for longer move to cloudwatch
 
 - Data Migration 6x R
   - Rehost - lift and shift
