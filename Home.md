@@ -20,7 +20,7 @@
   - Share Prefix list - can be applied for SG in other account
   - Share Outbound Route 53 Resolver
 
-- Cloudtrail - keeps logs for 90 daya - for longer move to cloudwatch
+- Cloudtrail - keeps logs for 90 daya - for longer move to Cloudwatch/S3 with Athena
 - Cloudtrail Insight - watch unusual activities, login attempts, missing regular logins, limit hit, ... (based on baseline and analyze by ML)
 
 
