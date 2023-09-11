@@ -42,6 +42,8 @@
   - Cloudtrail is not tracking
   - Encrypt EBS below is only via snapshots
 
+- S3 Access Points - makes easier to apply policies to folders in buckets, we can group folders and apply policy
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
