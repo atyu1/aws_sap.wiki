@@ -43,6 +43,9 @@
   - Encrypt EBS below is only via snapshots
 
 - S3 Access Points - makes easier to apply policies to folders in buckets, we can group folders and apply policy
+  - All Access Points have on DNS name
+  - It supports access only from VPC Endpoint
+  - Multi Region Access Points - supports multiple buckets from multiple regions - provides access to nearest bucket - failover control
 
 - Data Migration 6x R
   - Rehost - lift and shift
