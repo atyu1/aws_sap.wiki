@@ -46,6 +46,7 @@
   - All Access Points have on DNS name
   - It supports access only from VPC Endpoint
   - Multi Region Access Points - supports multiple buckets from multiple regions - provides access to nearest bucket low latency or failover control as Active/Standby
+- S3 Object Access Lambda Points - special Access points which use Lambda (Redact Content or Enrich), this lambda connects to regular Access Point (can be reused)
 
 - Data Migration 6x R
   - Rehost - lift and shift
