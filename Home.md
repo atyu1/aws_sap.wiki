@@ -29,7 +29,7 @@
 - KMS Created - regular - External Keys - imported to KMS
 - Import to KMS - only symetric keys and not with CloudHSM, no rotation
 - KMS Multi Region keys - primary in one main region, replicates keys to multiple region, same ID,name and so
-- CloudHSM - Keystore for KMS - 
+- CloudHSM - Keystore for KMS - can be used for HTTPS SSL offloading - behind EC2, keys never leave HSM
 
 - SSM Parameter Store - using KMS and IAM Policies, tree structure for Department, App and policies
 - SSM Parameter Store Policies - allow to Expire - TTL, with support of change notification to EventBridge
