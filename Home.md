@@ -48,6 +48,11 @@
   - Multi Region Access Points - supports multiple buckets from multiple regions - provides access to nearest bucket low latency or failover control as Active/Standby
 - S3 Object Access Lambda Points - special Access points which use Lambda (Redact Content or Enrich), this lambda connects to regular Access Point (can be reused)
 
+- Amazon Inspector - uses SSM to analyze EC2 OS level access or vulnereabilities (CVEs) - checks if there are new cves
+  - It is used for ECR Images to scan regularly
+  - Validating lambda security too
+  - Reports to Security hub and Event Bridge
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
