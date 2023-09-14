@@ -53,6 +53,9 @@
   - Validating lambda security too
   - Reports to Security hub and Event Bridge
 
+- GuardDuty - secure account by checking cloudtrail, VPC flow logs and dns logs and more optional
+  - help against cryptocurrency attacks
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
