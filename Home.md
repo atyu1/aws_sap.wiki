@@ -58,6 +58,8 @@
   - one account can be admin - delegated administrator
   - findings are sent to EventBrdige 
 
+- Amazon Detective - automatically find a root cause of security incident by analysing more logs
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
