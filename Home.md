@@ -55,6 +55,8 @@
 
 - GuardDuty - secure account by checking cloudtrail, VPC flow logs and dns logs and more optional
   - help against cryptocurrency attacks
+  - one account can be admin - delegated administrator
+  - findings are sent to EventBrdige 
 
 - Data Migration 6x R
   - Rehost - lift and shift
