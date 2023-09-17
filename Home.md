@@ -70,6 +70,18 @@
   - We can limit per function to avoid that one service (like APIGateway will use all 1000 and step  function will not have any left)
   - CodeDeploy can help to shift lambda's to new version - Linear (e.g. change every 10min 10% traffic), Canary (test on 10% traffic for 5m and after shift all) or all at once
 
+- API Gateway
+  - Timeout 29 sec- generates HTTP Error 504
+  - 10 Mb max payload size
+  - Can invoke other services like step functions
+  - If lambda working bad returns 502
+  - Supported Authentications - IAM, Lambda (custom authenticator), Cognito
+  - Usage Plans - defines who and how fast can access API methods
+  - Supports websockets
+  - API GW Resource Policy - supports filtering on API GW side, like source VPC or VPCe
+
+- App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
