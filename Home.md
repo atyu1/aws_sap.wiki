@@ -60,6 +60,16 @@
 
 - Amazon Detective - automatically find a root cause of security incident by analysing more logs
 
+- Amazon Lambda
+  - Max 10G memory
+  - CPU linked to RAM - max 6vcpu = 10G
+  - Timeout 15 min
+  - /tmp = 10G space
+  - deployment package - code = 50MB (zipped) or 250 MB unzipped
+  - Concurency - max 1000 lambda executions (when scalling, max number of processes)
+  - We can limit per function to avoid that one service (like APIGateway will use all 1000 and step  function will not have any left)
+  - CodeDeploy can help to shift lambda's to new version - Linear (e.g. change every 10min 10% traffic), Canary (test on 10% traffic for 5m and after shift all) or all at once
+
 - Data Migration 6x R
   - Rehost - lift and shift
   - Replatform - use RDS instead of Instance DB
