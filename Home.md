@@ -60,6 +60,14 @@
 
 - Amazon Detective - automatically find a root cause of security incident by analysing more logs
 
+- `Storage`
+- Amazon DataLifecycle manager vs Backup
+  - DLM is for managing EBS Snapshots and tagging them, create AMI
+  - Backup is bigger and do backup for more services
+- EBS not encrypted by default but can be enabled to after every new EBS is encrypted
+
+- EFS - Security groups manage access
+
 - Amazon Lambda
   - Max 10G memory
   - CPU linked to RAM - max 6vcpu = 10G
