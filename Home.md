@@ -74,6 +74,10 @@
   - free - have access to 28 metrics and for 14 days
   - premium - more metrics, sends notifications to cloudwatch, ...
 
+- AWS FSx - Does not support automatic migration to multiAZ if singleAZ is created, two options:
+  1. Create new FSx as MultiAZ and use datasync
+  2. Make a backup, shutdown and recreate a multiAZ from backup
+
 - Amazon Lambda
   - Max 10G memory
   - CPU linked to RAM - max 6vcpu = 10G
