@@ -67,6 +67,12 @@
 - EBS not encrypted by default but can be enabled to after every new EBS is encrypted
 
 - EFS - Security groups manage access
+  - EFS Access Points can limit access to specific folders via IAM permissions
+
+- S3
+  - Storage Lens - Analyze cost, best practices, anomalies, ... for organization and create dashboard
+  - free - have access to 28 metrics and for 14 days
+  - premium - more metrics, sends notifications to cloudwatch, ...
 
 - Amazon Lambda
   - Max 10G memory
