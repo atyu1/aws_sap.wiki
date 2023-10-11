@@ -68,6 +68,7 @@
 
 - EFS - Security groups manage access
   - EFS Access Points can limit access to specific folders via IAM permissions
+  - If provisioned, accessible via DX or VPN
 
 - S3
   - Storage Lens - Analyze cost, best practices, anomalies, ... for organization and create dashboard
