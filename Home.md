@@ -75,6 +75,15 @@
   - free - have access to 28 metrics and for 14 days
   - premium - more metrics, sends notifications to cloudwatch, ...
 
+- Cloudwatch
+  - Supports failover by having one primary and backup origin
+  - OAC - Limit access only to Cloudfront
+  - Lamda@edge - used for authorization/authentication, bot prevention, header/request/response manipulation, A/B testing
+  - Lambda@edge deployed at ragional cache, longer execution time 5-30s, node.sj/python
+  - Cloudfront functions deployed at the edge, pure javascript, shorter execution <1ms
+  - Viewer modifications can be done only either on cloudfront fuctions or lambda@edge
+  - Lambda@edge can be used to reduce latency if not cached by sending request to the origin in region closer to customer
+
 - AWS FSx - Does not support automatic migration to multiAZ if singleAZ is created, two options:
   1. Create new FSx as MultiAZ and use datasync
   2. Make a backup, shutdown and recreate a multiAZ from backup
