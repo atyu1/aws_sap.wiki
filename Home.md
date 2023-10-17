@@ -98,6 +98,15 @@
   - We can limit per function to avoid that one service (like APIGateway will use all 1000 and step  function will not have any left)
   - CodeDeploy can help to shift lambda's to new version - Linear (e.g. change every 10min 10% traffic), Canary (test on 10% traffic for 5m and after shift all) or all at once
 
+- AWS Step Functions
+  - Can invoke Lambda, ECS, Batch jobs, run other step functions, load data from DynamoDB, send message to sns or sqs
+  - JSON representation of flow
+  - Step functions can be invovked by CLI, Console, API, Lambda, API GW, Step Functions
+  - Mechanical turk is `not` working with Step functions - use older SWF
+  - 2 kind of workflows:
+    - Standard - execution max 1 year, more expensive
+    - Express - max 5min, cheaper, supports synchronous or asynchronous modes
+
 - API Gateway
   - Timeout 29 sec- generates HTTP Error 504
   - 10 Mb max payload size
