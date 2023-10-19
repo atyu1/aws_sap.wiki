@@ -107,6 +107,12 @@
     - Standard - execution max 1 year, more expensive
     - Express - max 5min, cheaper, supports synchronous or asynchronous modes
 
+- Kinesis 
+  - Streams - real time ingest data and forward (to custom consumers or Firehose), replay capability, can hold data up to 365 days
+  - Firehose - can send data to 3rd party, AWS S3, Opensearch or Redshift, custom endpoint HTTP can be supported to, can send to S3 after failed push
+  - Firehose sends data in batches (not fully real time) either after min 60s or 1MB (first fill win), can be modified the limit
+  - Analytics - Can anlyse input streams by SQL language and generate output streams or Error streams for results, input can be Kinesis Firehose or Streams
+
 - API Gateway
   - Timeout 29 sec- generates HTTP Error 504
   - 10 Mb max payload size
