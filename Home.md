@@ -143,6 +143,14 @@
   - Most recent data kept in memory, older stored
   - Usage: IoT, Analytic
 
+- AWS Athena
+  - Performance can be increased by:
+    1. Use columnar data - created by glue or so, parquet or OCR files are good
+    2. Compress data
+    3. Partition data on S3 to folders
+    4. Use bigger files
+  - Very powerful is federated queries - data source connector is located on Lambda, collects data from various sources and store back to S3
+
 - App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
 
 - Data Migration 6x R
