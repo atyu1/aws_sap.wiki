@@ -138,6 +138,11 @@
   - `Redshift Spectrum` = supports to read data from S3 directly/live but Redshift cluster must be running for that
   - `Redshift Workload Manager - RWM` - queues with priorities to avoid long running jobs to block quick ones
 
+- AWS TImestream
+  - Time Series DB - good to store/analyze trilion records per day
+  - Most recent data kept in memory, older stored
+  - Usage: IoT, Analytic
+
 - App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
 
 - Data Migration 6x R
