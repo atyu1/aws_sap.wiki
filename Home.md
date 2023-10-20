@@ -123,6 +123,21 @@
   - Supports websockets
   - API GW Resource Policy - supports filtering on API GW side, like source VPC or VPCe
 
+- Redshift
+  - Based on Postgres - OLAP = online analytical processing
+  - Scale to Petabyte data
+  - Columnar
+  - Good if we ha frequent processing due to provisioned infra - not good for sporadic (Athena is better for that)
+  - Loading data to it via S3 copy, kinesis firehose, dynamodb, dms, ...
+  - Supports for some clusters Multi-AZ
+  - 2 types of nodes:
+    1. Leader planning - query results, aggregate it
+    2. Compute node - do the processing
+  - Supports snapshots: Automated (takes and deletes frequently) or Manual - both can be used for cross region copy
+  - Snapshot can be restore to new cluster
+  - `Redshift Spectrum` = supports to read data from S3 directly/live but Redshift cluster must be running for that
+  - `Redshift Workload Manager - RWM` - queues with priorities to avoid long running jobs to block quick ones
+
 - App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
 
 - Data Migration 6x R
