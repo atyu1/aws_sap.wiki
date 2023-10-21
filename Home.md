@@ -153,6 +153,7 @@
 
 - SSM
   - Automation is done through SSM Automation, can be invoked by Event Bridge
+  - Supported by Windows and Linux and Mac
   - Patching is done by following steps:
     1. Define a patch baseline
     1. Define Patch Groups and add items based on tags
