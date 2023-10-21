@@ -151,6 +151,15 @@
     4. Use bigger files
   - Very powerful is federated queries - data source connector is located on Lambda, collects data from various sources and store back to S3
 
+- SSM
+  - Automation is done through SSM Automation, can be invoked by Event Bridge
+  - Patching is done by following steps:
+    1. Define a patch baseline
+    1. Define Patch Groups and add items based on tags
+    1. Define MW and add groups to it, schedule it, and so
+    1. Add AWS-RunPatchBaseline Run command to tasks of the MW
+    1. Monitor Patch Compliance through SSM Inventory
+
 - App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
 
 - Data Migration 6x R
