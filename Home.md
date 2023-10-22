@@ -160,7 +160,7 @@
     1. Define MW and add groups to it, schedule it, and so
     1. Add AWS-RunPatchBaseline Run command to tasks of the MW
     1. Monitor Patch Compliance through SSM Inventory
-
+- AWS CloudMap - Service discovery tool, register backends and frontend can ask Cloudmap to provide list, good if backend change IP or version, ...
 - App Sync = GraphQL - better data retrieval, filter whats needed - supported by websockets or MQTT
 
 - Data Migration 6x R
